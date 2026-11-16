@@ -48,3 +48,8 @@ The directory must contain a `main.bin` file.
 
 - The code in this project is distributed under the MIT License. See the `LICENSE` file for more information.
 - For information about the licenses of third-party materials included in this project, see `THIRD_PARTY_NOTICES.md`.
+
+## Credits
+
+- ChipLG08: Translator to English and Spanish, QoL improvements.
+- atuy1219: Original Yo-kai Watch 1 Smartphone Editor for Android.
