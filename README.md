@@ -51,5 +51,5 @@ The directory must contain a `main.bin` file.
 
 ## Credits
 
-- ChipLG08: Translator to English and Spanish, QoL improvements.
+- ChipLG08: Translation to English and Spanish, QoL improvements.
 - atuy1219: Original Yo-kai Watch 1 Smartphone Editor for Android.
